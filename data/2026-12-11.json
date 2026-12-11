@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11",
+  "title": "テスト号",
+  "range": "11/27〜12/11",
+  "summary": [
+    "安川電機が双腕15軸の AI ロボットを発売。人の両手作業を狙った製品が出始めた。",
+    "川崎重工とベッコフがロボット制御のオープン化で合意。ロボットも PLC と同じ EtherCAT の世界に入りつつある。",
+    "キーエンスの PLC 専用 AI エージェントが発売。ラダーを言葉で作る機能がメーカー純正でも始まった。"
+  ],
+  "sections": [
+    {
+      "name": "ロボット・自動化",
+      "items": [
+        {
+          "star": true,
+          "title": "安川電機、双腕15軸の AI ロボット「MOTOMAN NEXT-NHC10DE」発売",
+          "date": "12/1",
+          "what": "左右のアームと腰で15軸の協働型双腕ロボット。片手で部品を持ち、もう片手で組み付ける作業を狙う。7軸の塗装ロボットも同時に発売。",
+          "view": "双腕にすると治具を減らせる。その代わり、ティーチングと干渉確認は一気に難しくなる。",
+          "sources": [{"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"}]
+        },
+        {
+          "star": true,
+          "title": "川崎重工とベッコフ、ロボット制御のオープン化で合意",
+          "date": "11/26〜27",
+          "what": "SPS 2026 で合意。川崎重工のロボットに EtherCAT を採用し、ベッコフの PC ベース制御（TwinCAT）を使う検討。SIer 向けの教育も一緒に考える。",
+          "view": "ロボットと周辺機器を1台のコントローラーで同期させる流れ。PLC とロボットを I/O でつなぐハンドシェイクがどう変わるかに注目。",
+          "sources": [{"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news019.html"}]
+        },
+        {
+          "star": false,
+          "title": "スター精機、射出成形品の取出ロボット「LM シリーズ」",
+          "date": "12/10",
+          "what": "モジュール設計で、制御・通信方式も一新したとされる。",
+          "view": "",
+          "sources": [{"name": "robot digest", "url": "https://www.robot-digest.com/"}]
+        }
+      ]
+    },
+    {
+      "name": "PLC・制御・FA機器",
+      "items": [
+        {
+          "star": true,
+          "title": "キーエンス、PLC 専用 AI エージェント「KV Intelligence」発売",
+          "date": "11/16",
+          "what": "ラダー作成、デバッグ、プログラム要約を言葉で頼める。三菱電機の「GX Works Copilot」は開発中と報じられている。",
+          "view": "生成 AI でラダーを作る流れが、メーカー純正でも始まった。現場に広がるかは、AI が出したラダーを誰がどう確かめるか次第。",
+          "sources": [{"name": "オートメーション新聞", "url": "https://www.automation-news.jp/2026/11/111198/"}]
+        },
+        {
+          "star": false,
+          "title": "オムロン「CX-One Ver.4」と表示器「NS-B シリーズ」",
+          "date": "11月",
+          "what": "FA 統合ツールの新版。PLC のプログラミング、設定、立ち上げ、デバッグの工数削減をうたう。",
+          "view": "",
+          "sources": [{"name": "オートメーション新聞", "url": "https://www.automation-news.jp/2026/11/110480/"}]
+        },
+        {
+          "star": false,
+          "title": "IAI、電動シリンダ「エレシリンダー」が IO-Link に対応",
+          "date": "12/4",
+          "what": "電動シリンダを IO-Link でつなげるようになった。",
+          "view": "配線を減らせて、位置やエラーの情報も取れる。エアシリンダから置き換えるかを検討するときの材料になる。",
+          "sources": [{"name": "IAI 新製品情報", "url": "https://www.iai-robot.co.jp/product/new/index.html"}]
+        },
+        {
+          "star": false,
+          "title": "参考：三菱 FX3G が 2026年12月に生産終了という情報（要確認）",
+          "date": "",
+          "what": "生産終了の予定をまとめたサイトの情報。公式発表は未確認。",
+          "view": "練習用や小さな装置でまだ使われている機種。保守部品の確保や後継機への移行を考えるきっかけに。",
+          "sources": [{"name": "Reyoustyle", "url": "https://xn--fa-yi6cm1he11biw9b.net/column/fa-seisan-shuryo-calendar/"}]
+        }
+      ]
+    },
+    {
+      "name": "工作機械・加工",
+      "items": [
+        {
+          "star": false,
+          "title": "工作機械受注、1〜10月の累計は前年同期比 +43%",
+          "date": "",
+          "what": "10月単月は前月から減ったが、海外が約75%を占める。AI・データセンターや半導体向けの需要が業績を押し上げ、18社中12社が通期予想を上方修正した。11月分の速報は来週号で拾う。",
+          "view": "",
+          "sources": [
+            {"name": "Trading Economics", "url": "https://jp.tradingeconomics.com/japan/machine-tool-orders"},
+            {"name": "ニュースイッチ", "url": "https://newswitch.jp/p/50963"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "会社の動き",
+      "items": [
+        {
+          "star": false,
+          "title": "住友重機械工業、日本スピンドル製造を投資会社に売却",
+          "date": "12/9 報道",
+          "what": "完全子会社の全株式をアイ・シグマ・キャピタルに譲渡する契約を結んだ。",
+          "view": "",
+          "sources": [{"name": "オートメーション新聞", "url": "https://www.automation-news.jp/2026/12/111357/"}]
+        },
+        {
+          "star": false,
+          "title": "背景：FA 大手の再編が続いている",
+          "date": "10月",
+          "what": "三菱電機は配電制御機器を ABB との合弁に移し、工場の制御機器と AI・データのサービスに集中する。シュナイダーは PTC（CAD の Creo を作っている会社）を約3.6兆円で買収する。",
+          "view": "大手が「機器を売る会社」から「ソフトとデータで稼ぐ会社」に移りつつある。",
+          "sources": [{"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00409/"}]
+        }
+      ]
+    }
+  ]
+}
